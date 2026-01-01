@@ -1,0 +1,31 @@
+# Root gitignore for monorepo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+ENV/
+
+# FastAPI artifacts
+backend/__pycache__/
+backend/chroma_db/
+backend/uploaded_pdfs/
+backend/db/*.db
+backend/db/*.sqlite
+backend/db/*.sqlite3
+
+# Node / Vite
+node_modules/
+dist/
+
+# OS / tooling
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Logs
+*.log
